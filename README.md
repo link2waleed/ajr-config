@@ -1,6 +1,6 @@
 # AJR remote config
 
-The AJR app (build 34 and later) downloads `config.json` from
+The AJR app (build 33 and later) downloads `config.json` from
 https://link2waleed.github.io/ajr-config/config.json at launch and when it is reopened.
 Edit `config.json` on GitHub and commit: apps pick it up within minutes (GitHub Pages
 cache) and, for the Islamic date correction, within 6 hours of being reopened.
