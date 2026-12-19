@@ -3,7 +3,7 @@
 The AJR app (build 33 and later) downloads `config.json` from
 https://link2waleed.github.io/ajr-config/config.json at launch and when it is reopened.
 Edit `config.json` on GitHub and commit: apps pick it up within minutes (GitHub Pages
-cache) and, for the Islamic date correction, within 6 hours of being reopened.
+cache) and, for the Islamic date correction, within an hour when the app is reopened.
 
 The file must stay valid JSON. Check it at https://jsonlint.com before committing.
 
