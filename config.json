@@ -15,5 +15,9 @@
     "androidUrl": "https://play.google.com/store/apps/details?id=com.my.AJR.android",
     "iosUrl": "https://apps.apple.com/pk/app/ajr-deen-accountability/id6758246710"
   },
-  "hijriCorrection": []
+  "hijriCorrection": [],
+  "freeAccess": {
+    "from": "2027-02-07",
+    "until": "2027-03-10"
+  }
 }

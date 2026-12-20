@@ -35,3 +35,18 @@ Example: the app says Ramadan starts Mon 8 Feb 2027, Saudi Arabia announces Tue 
 It moves the Hijri date on Home and Prayer Times, Ramadan/Eid banners and pop-ups, the
 Ramadan journal prompt and daily challenge, and the White Days pop-up and notification.
 Set `"hijriCorrection": []` to go back to Umm al-Qura. Invalid values are ignored.
+
+## Free access for everyone (build 33 and later)
+
+```json
+"freeAccess": { "from": "2027-02-07", "until": "2027-03-10" }
+```
+
+No paywall for anyone from `from` to `until` (both included, the phone's own date).
+Subscribers are billed as usual. Delete the field (or add `"enabled": false`) to switch
+it off; afterwards people without a subscription see the paywall at their next app start.
+A typo (date not `YYYY-MM-DD`, or `from` after `until`) is ignored: the paywall stays.
+
+Current window: Ramadan 1448, from the day before the expected 1 Ramadan (Mon 8 Feb 2027)
+through the day after the expected Eid (Tue 9 Mar), to allow a day either way for the
+moon sighting.
